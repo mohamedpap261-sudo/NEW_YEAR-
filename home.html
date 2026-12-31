@@ -1,0 +1,432 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#24070d"><title>❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#f5fff7;font-family:Cairo,sans-serif;background:radial-gradient(ellipse at 50% 0%,#174b35,#0a251a 42%,#030b08);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#eafff0 1px,transparent 1px);background-size:46px 46px}.stars{position:fixed;inset:0;pointer-events:none}.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#eafff0;animation:twinkle 3s infinite}@keyframes twinkle{50%{opacity:1;transform:scale(1.5)}0%,100%{opacity:.2}}
+.screen{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px}.gate{width:min(100%,720px);text-align:center}.kicker{color:#f1d9a2;letter-spacing:2px;font-size:.76rem;font-weight:800}h1{font-size:clamp(2rem,7vw,4.2rem);line-height:1.35;color:#c9f6d7;margin:12px 0;text-shadow:0 0 30px #8df0b744}.intro{color:#c0d8c8;max-width:560px;margin:0 auto 24px;line-height:1.9}.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:590px;margin:26px auto}.unit{padding:15px 6px;border:1px solid #b8edca35;border-radius:18px;background:#ffffff0a}.unit strong{display:block;color:#f1d9a2;font-size:clamp(1.5rem,6vw,3rem);font-variant-numeric:tabular-nums}.unit span{font-size:.78rem;color:#b7d1bf}.panel{max-width:520px;margin:20px auto 0;padding:24px;border:1px solid #b8edca30;border-radius:24px;background:linear-gradient(145deg,#123626dd,#071a12ee);box-shadow:0 20px 70px #0005}.question{font-size:1.15rem;font-weight:800;margin-bottom:13px;color:#effff3}input{width:100%;padding:14px;border-radius:13px;border:1px solid #a8d9b7;background:#f4fff6;color:#102719;font:700 1rem Cairo;text-align:center;outline:none}button{font-family:Cairo;cursor:pointer}.enter{margin-top:13px;padding:12px 26px;border:0;border-radius:999px;background:linear-gradient(135deg,#d5f8df,#77d69c);color:#082116;font-weight:900;font-size:1rem}.hint{display:inline-block;margin-top:17px;background:none;border:0;color:#f1d9a2;text-decoration:underline;text-underline-offset:5px;font-weight:700}.hintText{display:none;color:#c9f6d7;margin:12px 0 0;font-weight:700}.hintText.show{display:block}.message{min-height:30px;margin:15px 0 0;color:#ffdca2;font-weight:700}.small{font-size:.8rem;color:#9bb9a7;margin-top:15px}
+#transition{display:none;position:fixed;inset:0;z-index:10;background:radial-gradient(circle,#153d2c,#020805 75%);align-items:center;justify-content:center;overflow:hidden}#transition.active{display:flex;animation:fadeBg 1s}.yearStage{text-align:center;position:relative;z-index:2}.yearLabel{font-size:.85rem;letter-spacing:5px;color:#b7d9c1}.yearOld,.yearNew{font-size:clamp(5rem,23vw,13rem);font-weight:900;line-height:1.15;letter-spacing:-5px}.yearOld{color:#d4d8d4;text-shadow:0 0 25px #fff8;animation:oldYear 2.2s forwards}.yearNew{position:absolute;inset:30px 0 auto;color:#d8ffe2;opacity:0;text-shadow:0 0 18px #8dffb8,0 0 60px #5be994;animation:newYear 2.5s 1.2s forwards}.yearCaption{opacity:0;color:#f1d9a2;font-size:clamp(1rem,4vw,1.5rem);animation:appear 1s 2.5s forwards}@keyframes oldYear{0%{transform:scale(1);opacity:1}55%{transform:scale(1.18);letter-spacing:8px}100%{transform:scale(2.1);opacity:0;filter:blur(18px)}}@keyframes newYear{0%{opacity:0;transform:scale(.55);filter:blur(20px)}65%{opacity:1;transform:scale(1.12);filter:blur(0)}100%{opacity:1;transform:scale(1)}}@keyframes appear{to{opacity:1;transform:none}}@keyframes fadeBg{from{opacity:0}to{opacity:1}}.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#d8ffe2;box-shadow:0 0 15px 4px #9dffc0;animation:fly 2.6s ease-out forwards}@keyframes fly{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+#memories{display:none;position:relative;z-index:1}#memories.show{display:block;animation:appear 1.2s}.wrap{width:min(100% - 32px,950px);margin:auto}.memHero{text-align:center;padding:65px 0 35px}.logo{width:min(100%,600px);height:auto;border-radius:12px;mix-blend-mode:screen}.memHero h2{font-size:clamp(2rem,6vw,3.5rem);color:#c9f6d7;margin:18px 0 8px}.memHero p,.sub{color:#bfd6c6;line-height:1.9;text-align:center}section{padding:40px 0}h3{text-align:center;color:#c9f6d7;font-size:clamp(1.5rem,4vw,2.2rem);margin:0 0 10px}.sub{margin:0 auto 25px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}figure{margin:0;padding:8px;background:#ffffff0b;border:1px solid #c9f5d51c;border-radius:20px;overflow:hidden}figure img{width:100%;height:320px;object-fit:cover;display:block;border-radius:13px}figcaption{text-align:center;padding:10px 4px;color:#d9eee0}.wide{grid-column:1/-1}.wide img{height:auto;max-height:320px;object-fit:contain;background:#000}.letter{max-width:760px;margin:25px auto;background:linear-gradient(145deg,#123426dd,#091d16ee);border:1px solid #b7edc52b;border-radius:25px;padding:clamp(20px,5vw,42px);line-height:2.1}.letter p{margin:0 0 13px}.sign{text-align:center;color:#f1d9a2;font-weight:800;font-size:1.3rem;margin-top:20px}footer{text-align:center;color:#91ad9b;padding:35px 0 55px}@media(max-width:600px){.gallery{grid-template-columns:1fr}.wide{grid-column:auto}figure img{height:300px}.wide img{height:auto}.panel{padding:20px 16px}.clock{gap:6px}.unit{padding:12px 3px}}
+
+/* Added surprise controls */
+.music-card{max-width:720px;margin:10px auto 38px;padding:18px 20px;border:1px solid #b8edca42;border-radius:22px;background:linear-gradient(135deg,#153b2bdf,#071a12ed);box-shadow:0 18px 55px #0004;text-align:right}
+.music-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.music-disc{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f4e7bd 0 10%,#b98b43 12% 22%,#173c2b 24% 100%);box-shadow:0 0 22px #d8bd7440;font-size:1.1rem}
+.music-title{font-weight:900;color:#e7f9eb}.music-sub{font-size:.78rem;color:#a9c7b2}
+.music-card audio{width:100%;height:42px;accent-color:#a7e6bd}
+.final-section{padding-top:24px}
+.envelope-card{max-width:700px;margin:22px auto 0;padding:30px 20px;text-align:center;border:1px solid #d7c18a55;border-radius:26px;background:radial-gradient(ellipse at 50% 0%,#31543d,#10291d 68%);box-shadow:0 20px 65px #0005;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.envelope-card:hover{transform:translateY(-4px);box-shadow:0 24px 70px #0007}
+.envelope-icon{font-size:3.5rem;display:block;filter:drop-shadow(0 0 18px #f2d9a566)}
+.envelope-card strong{display:block;color:#f3dfaa;font-size:1.25rem;margin-top:8px}
+.envelope-card span{display:block;color:#c1d9c8;font-size:.9rem;margin-top:5px}
+.choice-wrap{display:none;max-width:700px;margin:18px auto 0;text-align:center}
+.choice-wrap.show{display:block;animation:appear .45s ease both}
+.choice-title{color:#e4f5e8;font-weight:800;margin-bottom:12px}
+.choice-stage{position:relative;min-height:100px;border:1px dashed #c5e9ce3a;border-radius:18px;background:#ffffff06;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:14px;padding:18px}
+.choice-btn{border:0;border-radius:999px;padding:12px 22px;font:800 1rem Cairo;cursor:pointer;box-shadow:0 8px 24px #0003;transition:left .18s,top .18s,transform .18s}
+.yes-btn{background:linear-gradient(135deg,#d8f5dc,#86d7a0);color:#082116;z-index:2}
+.no-btn{background:#f3e5d2;color:#51351f;z-index:3}
+.opened-letter{display:none;max-width:780px;margin:22px auto 0;transform-origin:top center}
+.opened-letter.show{display:block;animation:letterOpen .85s cubic-bezier(.2,.8,.2,1) both}
+@keyframes letterOpen{0%{opacity:0;transform:perspective(900px) rotateX(-35deg) translateY(-18px) scale(.92);filter:blur(8px)}65%{opacity:1;filter:blur(0)}100%{opacity:1;transform:perspective(900px) rotateX(0) translateY(0) scale(1)}}
+@media(max-width:560px){.music-card{padding:15px}.choice-stage{min-height:125px;gap:8px;padding:12px}.choice-btn{padding:10px 15px;font-size:.88rem}.envelope-card{padding:24px 14px}}
+
+  
+/* Burgundy cinematic edition */
+:root{color-scheme:dark}body{background:radial-gradient(ellipse at 50% 0%,#641525 0%,#310912 42%,#080306 100%);color:#fff5f4}body:before{opacity:.12;background-image:radial-gradient(#ffd9dc 1px,transparent 1px)}
+#stars{opacity:.45}h1,.memHero h2,h3{color:#ffd5d9;text-shadow:0 0 24px #c52b4b55}.intro,.memHero p,.sub{color:#e3c3c8}.panel,.music-card,.letter{background:linear-gradient(145deg,#4b101ddd,#18070dee);border-color:#d65b754d;box-shadow:0 20px 70px #0008}.unit{border-color:#e6a4b035;background:#ffffff09}.unit strong{color:#ffd1a0}.unit span{color:#e5bfc5}.enter{background:linear-gradient(135deg,#ffd4d8,#c43c59);color:#27050d}.hint{color:#ffd0a0}.question{color:#fff0f1}.message{color:#ffd3a3}.small{color:#c89aa4}.music-title{color:#ffe4e6}.music-sub{color:#d2aab2}.music-card audio{accent-color:#d94b68}.music-disc{background:radial-gradient(circle,#ffe7dc 0 10%,#bd5267 12% 22%,#4b101d 24% 100%)}
+.envelope-card{background:radial-gradient(ellipse at 50% 0%,#762238,#240912 70%);border-color:#e3a1a755}.envelope-card strong{color:#ffe0b4}.envelope-card span{color:#e5c2c8}.choice-title{color:#ffe5e7}.choice-stage{border-color:#e9a8b13a;background:#ffffff08}.yes-btn{background:linear-gradient(135deg,#ffd4d8,#c43c59);color:#27050d}.no-btn{background:#f4e5dc;color:#51202a}.sign{color:#ffd2a0}footer{color:#b98b96}
+#transition{background:radial-gradient(circle,#641525,#080306 75%)}.yearNew{color:#ffe1e5;text-shadow:0 0 18px #ff7895,0 0 60px #e22d5c}.yearCaption{color:#ffd1a0}.spark{background:#ffd9df;box-shadow:0 0 15px 4px #ff7594}
+.snow-layer{position:fixed;inset:0;z-index:3;pointer-events:none;overflow:hidden}.snowflake{position:absolute;top:-20px;color:#fff;opacity:.9;text-shadow:0 0 8px #fff;animation:snowFall linear infinite;will-change:transform}@keyframes snowFall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+.gallery-shell{position:relative;max-width:850px;margin:24px auto 0}.gallery{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:10px 5px 22px;scrollbar-width:none}.gallery::-webkit-scrollbar{display:none}.gallery figure{flex:0 0 min(78vw,390px);scroll-snap-align:center;opacity:.76;transform:scale(.94);transition:transform .55s cubic-bezier(.2,.8,.2,1),opacity .55s,box-shadow .55s;border-color:#d75a7540;background:linear-gradient(145deg,#4a101b,#16070c);box-shadow:0 12px 35px #0006}.gallery figure.active{opacity:1;transform:scale(1);box-shadow:0 20px 55px #0009,0 0 0 1px #ef9baa55}.gallery figure img{height:340px;cursor:zoom-in;object-fit:cover}.gallery .wide{flex:0 0 min(82vw,500px)}.gallery .wide img{height:340px;object-fit:contain}.gallery-nav{display:flex;justify-content:center;align-items:center;gap:18px;margin:4px auto 0}.gallery-nav button{width:44px;height:44px;border-radius:50%;border:1px solid #e69aaa77;background:#511321;color:#ffe3e6;font-size:1.2rem}.gallery-count{color:#dcb2ba;font-size:.9rem;min-width:55px;text-align:center}
+.lightbox{display:none;position:fixed;inset:0;z-index:30;background:#050205ed;backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:24px}.lightbox.open{display:flex;animation:fadeBg .3s}.lightbox img{max-width:min(94vw,1100px);max-height:86vh;object-fit:contain;border-radius:14px;box-shadow:0 25px 90px #000}.lightbox-close{position:absolute;top:18px;left:18px;border:1px solid #ffffff55;background:#3b0b18;color:white;border-radius:50%;width:44px;height:44px;font-size:1.4rem}
+.third-cta{display:block;margin:30px auto 0;padding:14px 28px;border:1px solid #e9a0ad88;border-radius:999px;background:linear-gradient(135deg,#ffd5da,#a92749);color:#26060e;font:900 1.05rem Cairo;box-shadow:0 12px 35px #a51f3b44;transition:transform .25s,box-shadow .25s}.third-cta:hover{transform:translateY(-3px);box-shadow:0 16px 45px #d332584f}
+#flowerPage{display:none;position:fixed;inset:0;z-index:40;background:#020103;overflow:hidden;align-items:center;justify-content:center;text-align:center}#flowerPage.show{display:flex;animation:fadeBg 1.4s}.fireworks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.flower-content{position:relative;z-index:2;width:min(100%,760px);padding:20px}.flower-title{color:#ffe2e7;font-size:clamp(1.2rem,4vw,2rem);margin:0 0 8px;text-shadow:0 0 22px #e74772}.flower-sub{color:#d8aeb9;margin:0 0 8px}.number-flower{width:min(82vw,560px);height:min(82vw,560px);max-height:62vh;margin:auto;filter:drop-shadow(0 0 24px #ff427b66)}.flower-foot{color:#e7c4ca;font-size:.9rem;margin-top:4px}
+@media(max-width:600px){.gallery figure img,.gallery .wide img{height:300px}.gallery figure{flex-basis:84vw}.number-flower{max-height:55vh}}
+
+@keyframes drift{to{transform:translate3d(-35px,45px,0)}}
+.bouquet-page .eyebrow{font-size:12px;letter-spacing:4px;color:#e9a8c4;opacity:.85;margin-bottom:5px}
+.bouquet-page h1{font-family:Amiri,serif;font-size:clamp(31px,7vw,49px);font-weight:400;line-height:1.35;margin:0;color:#ffe6ef;text-shadow:0 0 28px #e65c9b55}
+.bouquet-page .sub{color:#c7a9b9;font-size:14px;margin:3px 0 0}
+.bouquet-page .scene{width:min(94vw,540px);height:min(105vw,510px);max-height:54vh;min-height:330px;position:relative;margin:2px 0 -2px}
+.bouquet-page .glow{position:absolute;width:65%;height:18%;left:17.5%;bottom:8%;background:#e34b9560;filter:blur(55px);border-radius:50%;z-index:-1}
+.bouquet-page .note{font-family:Amiri,serif;font-size:clamp(19px,4.6vw,25px);color:#ffe1ed;line-height:1.9;max-width:540px;margin:0 auto 14px}
+.bouquet-page .note span{color:#ff9fc3}
+.bouquet-page button:hover{transform:translateY(-2px);box-shadow:0 0 32px #e95d9c66}
+.bouquet-page .message{max-height:0;opacity:0;overflow:hidden;transition:max-height .9s ease,opacity .8s ease,margin .8s ease;color:#f7cbdc;font-family:Amiri,serif;font-size:22px;line-height:1.8;max-width:560px}
+.bouquet-page .message.show{max-height:220px;opacity:1;margin:18px 0 0}
+.bouquet-page footer{font-size:10px;color:#806b78;margin-top:20px;letter-spacing:1px}
+@media(max-height:720px){.bouquet-page .scene{height: min(92vw,390px);min-height:280px;max-height:46vh}
+.bouquet-page .note{font-size:19px}}
+#flowerPage.show{display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;overflow-x:hidden;background:radial-gradient(ellipse at 50% 42%,#25101f 0%,#100a13 42%,#050408 100%);padding:0}
+.bouquet-page{width:min(100%,760px);min-height:100svh;padding:34px 18px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:2;color:#fff;font-family:Cairo,sans-serif}
+.bouquet-page .scene canvas{width:100%;height:100%;display:block}
+.bouquet-page button{border:1px solid #f6a9c7aa;background:linear-gradient(135deg,#8e315d,#54223f);color:#fff;border-radius:999px;padding:12px 28px;font:600 14px Cairo;cursor:pointer;box-shadow:0 0 24px #e95d9c30;transition:.25s}
+.bouquet-page button:hover{transform:translateY(-2px);box-shadow:0 0 32px #e95d9c66}
+.bouquet-page footer{color:#806b78}
+@media(max-height:720px){.bouquet-page{padding-top:18px;padding-bottom:16px}}
+
+/* Uploaded 3D bouquet page */
+#flowerPage.show{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#030203}
+#flowerPage .webgl-bouquet{width:100%;height:100%;min-height:100svh;padding:0;display:block;position:relative;overflow:hidden;background:#030203}
+#flowerPage #flower3dCanvas{display:block;width:100%;height:100%;min-height:100svh;touch-action:none;cursor:grab}
+#flowerPage #flower3dAgain{position:fixed;z-index:3;bottom:calc(62px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#0c0709cc;color:#f3dbe3;border:1px solid #5a2b3e;border-radius:99px;padding:8px 20px;font:600 14px Cairo,sans-serif;white-space:nowrap}
+#flowerPage .bouquet-blessing{position:fixed;z-index:3;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;margin:0;text-align:center;color:#ffe6ef;font:700 clamp(20px,5vw,28px) Cairo,sans-serif;text-shadow:0 0 16px #e65c9b88;pointer-events:none}
+#flowerPage #flower3dError{position:fixed;z-index:4;inset:40% 16px auto;text-align:center;color:#ffe6ef;font:600 16px Cairo,sans-serif}
+
+
+/* Page navigation */
+.page-back{position:fixed;z-index:100;top:calc(14px + env(safe-area-inset-top,0px));right:14px;width:46px;height:46px;border-radius:50%;border:1px solid #f6c5d8aa;background:#170b13dd;color:#ffe6ef;font:700 25px Cairo,sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 24px #0008;cursor:pointer;backdrop-filter:blur(8px)}
+.page-back:active{transform:scale(.94)}
+#memoriesBack,#flowerBack{display:none}
+</style></head><body><div class="stars" id="stars"></div><div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+<main class="screen" id="gate"><div class="gate"><div class="kicker"></div><h1>جاهزة ابت؟</h1><p class="intro"></p>
+<div class="clock"><div class="unit"><strong id="days">00</strong><span>يوم</span></div><div class="unit"><strong id="hours">00</strong><span>ساعة</span></div><div class="unit"><strong id="minutes">00</strong><span>دقيقة</span></div><div class="unit"><strong id="seconds">00</strong><span>ثانية</span></div></div>
+<div class="panel"><div class="question">اسم ابننا إيه؟ 👀</div><input id="password" type="password" placeholder="اكتبي كلمة السر هنا" autocomplete="off"><button class="enter" id="submit">افتحي الباب ✨</button><br><button class="hint" id="hint">مش فاكرة؟ اضغطي هنا للتلميح</button><div class="hintText" id="hintText">كلمة السر الصح جعفنار يا زنجية!</div><div class="message" id="message" aria-live="polite"></div><div class="small">استني العداد يخلص، ايه فضولك داا!!</div></div></div></main>
+<div id="transition"><div class="yearStage"><div class="yearLabel"></div><div class="yearOld">2026</div><div class="yearNew">2027</div><div class="yearCaption"></div></div></div>
+<main id="memories"><button class="page-back" id="memoriesBack" type="button" aria-label="العودة للصفحة السابقة">←</button><div class="wrap"><header class="memHero"><img class="logo" src="assets/elrok-rony.png" alt="Elrok قلب Rony"><h2>كل سنة وإنتي طيبة يا رقوشتي</header>
+<div class="music-card"><div class="music-head"><div class="music-disc">♫</div><div><div class="music-title"></div><div class="music-sub">معايا – بهاء سلطان</div></div></div><audio controls preload="metadata"><source src="assets/ma3aya.mp3" type="audio/mpeg">المتصفح لا يدعم تشغيل الصوت.</audio></div>
+<section><h3>شوية حشيش لينا</h3><p class="sub">صور وتفاصيل يمكن بسيطة… بس ليها مكانها الخاص.</p><div class="gallery-shell"><div class="gallery" id="gallery">
+<figure><img src="assets/together-1.jpg" alt="ذكرى أمام شجرة الكريسماس"><figcaption></figcaption></figure>
+<figure><img src="assets/together-2.jpg" alt="ذكرى معًا"><figcaption></figcaption></figure>
+<figure><img src="assets/roblox-memory-1.jpg" alt="ذكرى Roblox"><figcaption></figcaption></figure>
+<figure><img src="assets/roblox-memory-2.jpg" alt="ذكرى Roblox أخرى"><figcaptionر</figcaptionشوية></figcaption></figure>
+<figure><img src="assets/cute-game-memory.jpg" alt="شخصيات لطيفة في عالم اللعبة"><figcaption></figcaption></figure>
+<figure><img src="assets/roblox-together-memory.jpg" alt="ذكرى شخصيتينا في اللعبة"><figcaption></figcaption></figure>
+<figure class="wide"><img src="assets/art-and-words.jpg" alt="رسومات وكتابة بخط اليد"><figcaption></figcaption></figure></div><div class="gallery-nav"><button id="galleryPrev" aria-label="الصورة السابقة">❯</button><span class="gallery-count" id="galleryCount">1 / 7</span><button id="galleryNext" aria-label="الصورة التالية">❮</button></div></div></section>
+<section class="final-section"><h3>وفيه حاجة أخيرة… 💌</h3><p class="sub"></p>
+<div class="envelope-card" id="envelopeCard" role="button" tabindex="0" aria-label="افتحي المفاجأة الأخيرة">
+<span class="envelope-icon">💌</span><strong>فيه رسالة مستنياكي يا رقوشتي</strong><span>اضغطي هنا عشان تعرفي اللي فيها</span>
+</div>
+<div class="choice-wrap" id="choiceWrap"><div class="choice-title">متأكدة إنك عايزة تفتحيها؟ 👀</div>
+<div class="choice-stage" id="choiceStage"><button class="choice-btn yes-btn" id="yesBtn">أكيد يعني 😂</button><button class="choice-btn no-btn" id="noBtn">لا مش حفتح 🙈</button></div></div>
+<article class="letter opened-letter" id="openedLetter">
+<p>كل سنة وانتي طيبة يا رقوشتي، ويارب السنة الجديدة تكون مخبيالك فرحة ونجاح، ويارب ربنا يوفقك في كل اختياراتك الجاية.</p>
+<p>حبيت أقولك إنك بالنسبالي مش شخص عادي… انتي ليكي مكانة غالية عندي أنا نفسي مش عارف غلاوتها.</p>
+<p>وأحب أقولك إني بحب كل دقيقة وثانية معاكي، وبستنى الوقت اللي أكلمك فيه حتى لو فضلنا ساكتين، وانتي بالنسبالي مميزة عن أي حد… عشان انتي غير أي حد.</p>
+<p>وأحب أقولك إني بعشق عيونك وضحكتك وصوتك، ولو فضلت من هنا لبكرا أتكلم مش هخلص حرفيًا… وضحكتك بتصلح أي يوم وحش.</p>
+<p>آهه ونسيت أقولك… انتي بتبقي أحلى من كل آخر مرة أشوفك فيها… فخفي علينا شوية 😂🙂‍↔️</p>
+<p>ويارب السنة الجديدة تكون سعيدة عليكي 💚</p><div class="sign"> </div></article><button class="third-cta" id="thirdCta">اضغطي هنا كدا 😉</button></section><footer>كل سنة وإنتي أجمل تفاصيل الحكاية ♥</footer></div></main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة"><button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">×</button><img id="lightboxImage" alt="صورة مكبرة"></div>
+<div id="flowerPage"><button class="page-back" id="flowerBack" type="button" aria-label="العودة للصفحة السابقة">←</button>
+  <div class="bouquet-page webgl-bouquet" dir="rtl">
+    <canvas id="flower3dCanvas" aria-label="بوكيه ورد متحرك ثلاثي الأبعاد"></canvas>
+    <p class="bouquet-blessing">ربنا يخليكي ليا🤍</p>
+    <button id="flower3dAgain" type="button">شوفه من الأول</button>
+    <p id="flower3dError" hidden>المتصفح ده مش قادر يشغّل الرسم ثلاثي الأبعاد (WebGL). جرّبي متصفح تاني.</p>
+  </div>
+</div>
+<script>
+const stars=document.getElementById('stars');for(let i=0;i<75;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';stars.appendChild(s)}
+const target=new Date('2027-01-01T00:00:00+02:00').getTime(),pass=document.getElementById('password'),msg=document.getElementById('message');let unlocked=Date.now()>=target,started=false;
+function remaining(){return target-Date.now()}function update(){let diff=Math.max(0,remaining()),d=Math.floor(diff/86400000);diff%=86400000;let h=Math.floor(diff/3600000);diff%=3600000;let m=Math.floor(diff/60000),s=Math.floor(diff%60000/1000);days.textContent=String(d).padStart(2,'0');hours.textContent=String(h).padStart(2,'0');minutes.textContent=String(m).padStart(2,'0');seconds.textContent=String(s).padStart(2,'0');if(remaining()<=0){unlocked=true;document.querySelector('.small').textContent='وصلنا 2027… اكتبي كلمة السر وافتحي المفاجأة ❤️';if(pass.value.trim()==='جعفنار')startTransition()}else{unlocked=false;}}
+setInterval(update,250);update();document.getElementById('hint').onclick=()=>document.getElementById('hintText').classList.toggle('show');
+function check(){if(!unlocked){msg.textContent='صبرك شوية، لسه بدري 😂';return}if(pass.value.trim()!=='جعفنار'){msg.textContent='مش دي كلمة السر… جربي تاني يا رقوشتي 👀';return}msg.textContent='كده الإجابة صح… استعدي للمفاجأة 💚';startTransition()}
+document.getElementById('submit').onclick=check;pass.addEventListener('keydown',e=>{if(e.key==='Enter')check()});
+function startTransition(){if(started)return;started=true;let stage=document.getElementById('transition');stage.classList.add('active');for(let i=0;i<95;i++){let p=document.createElement('i');p.className='spark';p.style.left='50%';p.style.top='50%';p.style.setProperty('--x',(Math.random()*innerWidth-innerWidth/2)+'px');p.style.setProperty('--y',(Math.random()*innerHeight-innerHeight/2)+'px');p.style.animationDelay=Math.random()*.8+'s';stage.appendChild(p)}setTimeout(()=>{document.getElementById('gate').style.display='none';stage.style.display='none';document.getElementById('memories').classList.add('show');document.getElementById('memoriesBack').style.display='flex';scrollTo(0,0)},4300)}
+
+const envelopeCard=document.getElementById('envelopeCard');
+const choiceWrap=document.getElementById('choiceWrap');
+const choiceStage=document.getElementById('choiceStage');
+const noBtn=document.getElementById('noBtn');
+const yesBtn=document.getElementById('yesBtn');
+const openedLetter=document.getElementById('openedLetter');
+function revealChoices(){choiceWrap.classList.add('show');envelopeCard.style.display='none';}
+envelopeCard.addEventListener('click',revealChoices);
+envelopeCard.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();revealChoices();}});
+noBtn.addEventListener('click',e=>{
+  e.preventDefault();
+  const area=choiceStage.getBoundingClientRect();
+  const btn=noBtn.getBoundingClientRect();
+  const maxX=Math.max(0,area.width-btn.width-20);
+  const maxY=Math.max(0,area.height-btn.height-20);
+  noBtn.style.position='absolute';
+  noBtn.style.left=(10+Math.random()*maxX)+'px';
+  noBtn.style.top=(10+Math.random()*maxY)+'px';
+  noBtn.style.transform='rotate('+(Math.random()*18-9)+'deg)';
+  noBtn.textContent=['مش هتعرفي تمسكيه 😂','حاولي تاني 🙈','لسه مصممة؟ 😂','لا دي صعبة 😜'][Math.floor(Math.random()*4)];
+});
+yesBtn.addEventListener('click',()=>{
+  choiceWrap.style.display='none';
+  openedLetter.classList.add('show');
+  openedLetter.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+
+// Gentle snowfall on the first page.
+const snowLayer=document.getElementById('snowLayer');
+for(let i=0;i<38;i++){const fl=document.createElement('span');fl.className='snowflake';fl.textContent=['❄','•','✧'][Math.floor(Math.random()*3)];fl.style.left=Math.random()*100+'%';fl.style.fontSize=(4+Math.random()*6)+'px';fl.style.opacity=(.35+Math.random()*.35).toFixed(2);fl.style.animationDuration=(16+Math.random()*14)+'s';fl.style.animationDelay=(-Math.random()*28)+'s';fl.style.setProperty('--drift',(Math.random()*55-27)+'px');snowLayer.appendChild(fl)}
+// Cinematic gallery navigation and full-screen image viewer.
+const gallery=document.getElementById('gallery'),galleryItems=[...gallery.querySelectorAll('figure')],galleryCount=document.getElementById('galleryCount');let galleryIndex=0;
+function setGalleryActive(index){galleryIndex=(index+galleryItems.length)%galleryItems.length;galleryItems.forEach((item,i)=>item.classList.toggle('active',i===galleryIndex));galleryCount.textContent=(galleryIndex+1)+' / '+galleryItems.length;galleryItems[galleryIndex].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'})}
+document.getElementById('galleryPrev').onclick=()=>setGalleryActive(galleryIndex-1);document.getElementById('galleryNext').onclick=()=>setGalleryActive(galleryIndex+1);galleryItems.forEach((item,i)=>{item.querySelector('img').addEventListener('click',()=>{setGalleryActive(i);const box=document.getElementById('lightbox');document.getElementById('lightboxImage').src=item.querySelector('img').src;box.classList.add('open')})});
+const lightbox=document.getElementById('lightbox');function closeLightbox(){lightbox.classList.remove('open')}document.getElementById('lightboxClose').onclick=closeLightbox;lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});setGalleryActive(0);
+
+// أزرار الرجوع بين الصفحات.
+const memoriesBack=document.getElementById('memoriesBack');
+const flowerBack=document.getElementById('flowerBack');
+memoriesBack.addEventListener('click',()=>{
+  document.getElementById('memories').classList.remove('show');
+  document.getElementById('memories').style.display='none';
+  document.getElementById('gate').style.display='flex';
+  document.getElementById('transition').style.display='none';
+  scrollTo(0,0);
+});
+flowerBack.addEventListener('click',()=>{
+  flowerPage.classList.remove('show');
+  flowerBack.style.display='none';
+  memoriesBack.style.display='flex';
+  document.getElementById('memories').style.display='block';
+  document.getElementById('memories').classList.add('show');
+  scrollTo(0,0);
+});
+// الصفحة الثالثة: بوكيه الورد ثلاثي الأبعاد المرفوع.
+const thirdCta=document.getElementById('thirdCta'),flowerPage=document.getElementById('flowerPage');
+thirdCta.addEventListener('click',()=>{flowerPage.classList.add('show');flowerBack.style.display='flex';memoriesBack.style.display='none';startWebGLBouquet();});
+function startWebGLBouquet(){
+if(window.__webglBouquetStarted)return;window.__webglBouquetStarted=true;
+const cv=document.getElementById('flower3dCanvas'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+if(!gl){document.getElementById('flower3dError').hidden=false;return}
+
+/* ---------- math ---------- */
+let seed=7;const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],mul=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],
+cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],
+norm=a=>mul(a,1/(Math.hypot(...a)||1)),
+mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t],
+cl=t=>Math.max(0,Math.min(1,t)),sm=(a,b,x)=>{const t=cl((x-a)/(b-a));return t*t*(3-2*t)},
+hex=h=>[(h>>16&255)/255,(h>>8&255)/255,(h&255)/255];
+
+/* ---------- point buffer: pos, normal, colour, delay ---------- */
+const data=[];
+function put(p,n,c,delay){data.push(p[0],p[1],p[2],n[0],n[1],n[2],c[0],c[1],c[2],delay)}
+/* sample a parametric sheet f(u,v) */
+function sheet(nu,nv,f,col,delay){
+  for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){
+    const u=(i+R()*.7)/nu,v=(j+R()*.7)/nv,p=f(u,v),a=f(u+.004,v),b=f(u,v+.004);
+    const n=norm(cross([a[0]-p[0],a[1]-p[1],a[2]-p[2]],[b[0]-p[0],b[1]-p[1],b[2]-p[2]]));
+    const c=col(u,v),k=.93+R()*.14;
+    put(p,n,mul(c,k),delay+R()*.5);
+  }
+}
+const HEART=[0,.55,0];
+function frame(dir,spin){
+  const n=norm(dir);let x=norm(cross(Math.abs(n[1])>.95?[1,0,0]:[0,1,0],n)),z=cross(n,x);
+  const c=Math.cos(spin),s=Math.sin(spin);
+  return{n,x:add(mul(x,c),mul(z,s)),z:add(mul(x,-s),mul(z,c))};
+}
+const place=(F,o,x,y,z)=>[o[0]+F.x[0]*x+F.n[0]*y+F.z[0]*z,o[1]+F.x[1]*x+F.n[1]*y+F.z[1]*z,o[2]+F.x[2]*x+F.n[2]*y+F.z[2]*z];
+
+/* ---------- lily ---------- */
+function lily(dir,spin,dist,size,delay){
+  const F=frame(dir,spin),O=add(HEART,mul(F.n,dist));
+  for(let k=0;k<6;k++){
+    const inner=k%2,ang=k*Math.PI/3,L=size*(inner?.95:1.04),W=size*(inner?.27:.2),ca=Math.cos(ang),sa=Math.sin(ang);
+    const f=(s,v)=>{const u=v*2-1,w=W*Math.pow(Math.sin(Math.PI*Math.min(.985,Math.pow(s,.82))),.9)*(1+.07*Math.sin(s*26)*Math.abs(u)**3);
+      const r=.04+L*s*.92,h=L*(.62*Math.sin(s*2.05)-.2*s*s*s*s)+Math.abs(u)**1.6*w*.45-(1-Math.abs(u))**4*.02+inner*.035,t=u*w;
+      return place(F,O,ca*r-sa*t,h,sa*r+ca*t)};
+    const spots=Array.from({length:26},()=>[.12+R()*.52,.5+(R()-.5)*.55]);
+    sheet(92,52,f,(s,v)=>{const u=Math.abs(v*2-1);
+      let c=mix(hex(0x8d1248),hex(0xd4467f),sm(.05,.62,u+s*.2));
+      c=mix(c,hex(0xf6e3e8),sm(.6,.86,u+s*.12));
+      c=mix(c,hex(0xf3d9df),sm(.9,1,s));
+      c=mix(c,hex(0x5e0a2e),(1-sm(0,.1,u))*.7*(1-s*.6));
+      c=mix(c,hex(0x9c9a4e),1-sm(.04,.22,s));
+      for(const p of spots)if(Math.hypot(s-p[0],(v-p[1])*.55)<.013)return hex(0x55072a);
+      return c},delay);
+  }
+  for(let k=0;k<7;k++){
+    const a=k*.95+.4,pist=k===6,reach=pist?.05:size*(.3+R()*.14),len=size*(pist?.92:.7+R()*.14);
+    const tip=t=>place(F,O,Math.cos(a)*reach*t*t,len*t,Math.sin(a)*reach*t*t);
+    for(let i=0;i<110;i++){const p=tip(i/110);put(p,F.n,hex(0xcbd39a),delay+.5)}
+    const e=tip(1),ax=[Math.cos(a+1.6),0,Math.sin(a+1.6)];
+    for(let i=0;i<150;i++){const t=(R()-.5)*size*.17,j=()=>(R()-.5)*size*.05;
+      put(place(F,e,ax[0]*t+j(),j(),ax[2]*t+j()),F.n,pist?hex(0x8a2a55):mix(hex(0x8c2f0c),hex(0xdb6a1c),R()),delay+.6)}
+  }
+}
+
+/* ---------- rose ---------- */
+function rose(dir,spin,dist,size,pal,delay){
+  const F=frame(dir,spin),O=add(HEART,mul(F.n,dist-size*.35)),N=17;
+  for(let k=0;k<N;k++){
+    const q=k/(N-1),turn=k*2.39996,span=2.3-.9*q,reach=size*(.62+.42*q),lean=.08+1.15*q*q;
+    const f=(s,v)=>{const u=v*2-1,a=turn+u*span*.5*(.45+.55*Math.sin(s*1.57));
+      const lip=sm(.7,1,s)*q,r=size*(.05+.12*q)+reach*Math.sin(s*1.5)*Math.sin(lean)+lip*size*.16;
+      const h=reach*s*(1-u*u*.16*s)*(Math.cos(lean)*.8+.2)-lip*size*.08;
+      return place(F,O,Math.cos(a)*r,h,Math.sin(a)*r)};
+    sheet(30,Math.round(34+30*q),f,(s,v)=>mul(mix(mix(hex(pal[0]),hex(pal[1]),sm(.15,.95,s)*(.55+.45*q)),hex(pal[2]),sm(.82,.96,s)),.55+.45*sm(0,.8,s)+(k%2)*.1),delay);
+  }
+}
+
+/* ---------- leaf ---------- */
+function leaf(dir,spin,dist,size,delay){
+  const F=frame(dir,spin),O=add(HEART,mul(F.n,dist*.7));
+  sheet(62,26,(s,v)=>{const u=v*2-1,w=size*.24*Math.sin(Math.PI*s);return place(F,O,u*w,size*.75*s+Math.abs(u)*w*.3,size*.55*s*s)},
+    (s,v)=>Math.abs(v-.5)<.04?hex(0x6d8a4a):mix(hex(0x14281a),hex(0x3f6238),s),delay);
+}
+
+/* ---------- arrange the dome ---------- */
+const dirs=(n,off,maxA)=>Array.from({length:n},(_,i)=>{const t=(i+.5)/n,th=Math.acos(1-t*(1-Math.cos(maxA))),ph=i*2.39996+off;
+  return norm([Math.sin(th)*Math.cos(ph),Math.cos(th)*.9,Math.sin(th)*Math.sin(ph)+.42])});
+const roses=[[0x6e2038,0xb4516a,0xdc93a3],[0x7a5a3c,0xc9ac86,0xeadcc0],[0x57162b,0x93324d,0xc4697d],[0x8a3b52,0xc9798c,0xebb9c2]];
+dirs(18,1.1,1.5).forEach((d,i)=>rose(d,R()*6,1.2+R()*.12,.45+R()*.08,roses[i%4],2.3+(1-d[1])*1.2));
+[[0,.45,1],[-.8,.6,.55],[.82,.55,.5],[0,1,.05],[-.55,.95,-.35],[.62,.9,-.35],[-.62,.1,.85],[.66,.08,.82],[-1,.38,-.2],[1,.4,-.2],[0,.6,-.85]]
+  .forEach((d,i)=>lily(d,i*1.7,1.5+(i%3)*.08,.78+R()*.1,3+i*.17));
+dirs(34,.3,1.75).forEach(d=>leaf(d,R()*6,1.15,.75+R()*.3,2+R()));
+for(let i=0;i<26000;i++){const y=R()*1.6-.5,a=R()*6.283,r=Math.sqrt(Math.max(0,1-(y/1.2)**2))*(.9+R()*.25);
+  const n=[Math.cos(a)*r,y,Math.sin(a)*r];put(add(HEART,n),norm(n),mix(hex(0x0d160e),hex(0x3a2028),R()),2+R())}
+
+/* ---------- wrapping paper, ribbon ---------- */
+const prof=(q,k)=>{for(let i=1;i<k.length;i++)if(q<=k[i][0]){const a=k[i-1],b=k[i];return a[1]+(b[1]-a[1])*(q-a[0])/(b[0]-a[0])}return k[k.length-1][1]};
+[[0,1,0],[1,1.07,.45]].forEach(([layer,wide,turn])=>{
+  sheet(230,520,(q,v)=>{const a=v*6.28319,w=Math.abs(((a/6.28319*7+turn)%1)*2-1);
+    const fold=Math.sin(a*21+layer*2)*.5+Math.sin(a*35)*.3;
+    let r=prof(q,[[0,.62],[.15,.23],[.19,.22],[.55,.95],[1,2.02]])*(q>.2?wide:1);
+    r*=1+.04*fold*sm(.02,.4,q);
+    const top=.95-.62*Math.cos(a)-.28*layer+.55*w**1.3;
+    const y=q<.19?-3+q/.19*.95:-2.05+(top+2.05)*((q-.19)/.81);
+    return[r*Math.sin(a),y,r*Math.cos(a)]},
+  (q,v)=>{const a=v*6.28319,f=Math.sin(a*21+layer*2)*.5+Math.sin(a*35)*.3;
+    let c=mix(hex(0x8a4259),hex(0xd4879b),cl(.45+f*.5+q*.25-layer*.1));
+    return mix(c,hex(0xf3ccd6),sm(.965,.99,q))},.25+layer*.25);
+});
+const satin=(a,b)=>mix(hex(0x9d8f93),hex(0xf2e8e8),cl(.6+.4*Math.sin(a*9+b*3)));
+sheet(26,260,(u,v)=>{const a=v*6.283,r=.27+.035*Math.sin(u*3.14);return[r*Math.sin(a),-2.17+u*.22,r*Math.cos(a)]},satin,1.4);
+for(const s of[-1,1]){
+  sheet(30,90,(u,t)=>{const a=t*6.283,w=(u-.5)*.17*(.35+Math.abs(Math.sin(a/2)));
+    return[s*(.05+.62*Math.sin(a/2)),-2.04+.2*Math.sin(a)+w,.31+.07*Math.sin(a/2)]},satin,1.6);
+  sheet(20,120,(u,t)=>[s*(.05+.42*t+.05*Math.sin(t*9))+(u-.5)*.15,-2.08-1.0*t+(u-.5)*.07*s,.32+.2*Math.sin(t*3)],satin,1.8);
+}
+const N=data.length/10;
+
+/* ---------- butterfly (x = wing span, z = body axis) ---------- */
+const fly=[];
+for(let i=0;i<5200;i++){
+  const side=R()<.5?-1:1,up=R()<.6,a=R()*6.283,d=Math.sqrt(R());
+  const x=(up?.3:.21)+Math.cos(a)*d*(up?.3:.2),z=(up?-.12:.16)+Math.sin(a)*d*(up?.19:.15)-(up?x*.25:0);
+  let c=mix(hex(0x0b3f9e),hex(0x3fb4ff),cl(1.2-d));if(d>.82)c=hex(0x081026);if(d>.86&&R()<.12)c=hex(0xdcefff);
+  fly.push(x*side,0,z,0,1,0,...c,0);
+}
+for(let i=0;i<260;i++)fly.push((R()-.5)*.045,(R()-.5)*.04,(R()-.5)*.48,0,1,0,.08,.05,.07,0);
+
+/* ---------- shaders ---------- */
+function prog(vs,fs){const p=gl.createProgram();
+  for(const[t,s]of[[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);
+    if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}
+  gl.linkProgram(p);return p}
+const P=prog(`
+attribute vec3 p,n,c;attribute float d;
+uniform float t,yaw,pitch,zoom,px,flap,isFly,head;uniform vec2 asp;uniform vec3 at;
+varying vec3 col;
+float h(float x){return fract(sin(x)*43758.5453);}
+vec3 view(vec3 v){float c1=cos(yaw),s1=sin(yaw),c2=cos(pitch),s2=sin(pitch);
+  v=vec3(c1*v.x+s1*v.z,v.y,-s1*v.x+c1*v.z);return vec3(v.x,c2*v.y-s2*v.z,s2*v.y+c2*v.z);}
+void main(){
+  vec3 q=p,nn=n;
+  if(isFly>.5){
+    float a=abs(q.x)*sin(flap),x=q.x*cos(flap);
+    q=vec3(x,q.y+a,q.z);
+    float cs=cos(head),sn=sin(head);q=vec3(cs*q.x+sn*q.z,q.y,-sn*q.x+cs*q.z)+at;
+  }
+  float k=isFly>.5?1.:clamp((t-d)/1.9,0.,1.);
+  float e=1.-pow(1.-k,3.);
+  float r=h(dot(p,vec3(12.9,78.2,37.7))+d),r2=h(r*91.7);
+  float ang=r*6.283+t*1.3,rad=1.+5.*r2;
+  vec3 from=vec3(cos(ang)*rad,-3.4+3.*h(r2*7.)+sin(ang*2.)*.3,sin(ang)*rad);
+  q=mix(from,q,e);
+  q.xz+=(1.-e)*vec2(-q.z,q.x)*.6;
+  vec3 v=view(q-vec3(0.,-.32,0.));
+  v.y-=(zoom-1.)*.8;
+  float depth=11.-v.z,f=2.75*zoom/depth;
+  gl_Position=vec4(v.x*f*asp.x,v.y*f*asp.y,(depth-11.)/8.,1.);
+  float dust=(k<=0.)?step(.985,r2):1.;
+  gl_PointSize=max(1.,px*f*(k<1.?.55+.45*e:1.))*dust;
+  if(dust<.5||(k<1.&&h(r*51.3)>.1+.9*k*k))gl_Position=vec4(2.,2.,2.,1.);
+  vec3 m=view(nn);if(m.z<0.)m=-m;
+  float light=.5+.6*max(0.,dot(m,normalize(vec3(-.35,.6,.72))));
+  if(isFly>.5)light=1.15;
+  col=mix(vec3(1.,.78,.86)*(.35+.65*r2),c*light,smoothstep(.45,1.,k));
+  col*=1.+.9*step(.997,h(r*3.+floor(t*3.+r*9.)*.137));
+}`,`precision mediump float;varying vec3 col;void main(){gl_FragColor=vec4(col,1.);}`);
+
+/* post pass: every low-res cell becomes a tiny stitched glyph */
+const Q=prog(`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,
+`precision highp float;uniform sampler2D tx;uniform vec2 cells,cell;
+void main(){vec2 g=gl_FragCoord.xy/cell,id=floor(g),f=fract(g);
+  vec3 c=texture2D(tx,(id+.5)/cells).rgb;
+  float r=fract(sin(dot(id,vec2(12.99,78.23)))*43758.5);
+  float body=step(.08,f.x)*step(f.x,.92)*step(.06,f.y)*step(f.y,.94);
+  float bar=step(.38,f.y)*step(f.y,.62)*step(r,.5)+step(.36,f.x)*step(f.x,.64)*step(.5,r);
+  float k=mix(.62,1.,body)+.22*min(bar,1.)*body;
+  gl_FragColor=vec4(c*k,1.);}`);
+
+const buf=a=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(a),gl.STATIC_DRAW);return b};
+const main=buf(data),wing=buf(fly),quad=buf([-1,-1,3,-1,-1,3]);
+const U={},u=n=>gl.getUniformLocation(P,n);
+'t yaw pitch zoom px flap isFly head asp at'.split(' ').forEach(n=>U[n]=u(n));
+const A=['p','n','c','d'].map(n=>gl.getAttribLocation(P,n)),qa=gl.getAttribLocation(Q,'a');
+function bind(b){gl.bindBuffer(gl.ARRAY_BUFFER,b);
+  [[3,0],[3,12],[3,24],[1,36]].forEach(([s,o],i)=>{gl.enableVertexAttribArray(A[i]);gl.vertexAttribPointer(A[i],s,gl.FLOAT,false,40,o)})}
+
+const tex=gl.createTexture(),fb=gl.createFramebuffer(),rb=gl.createRenderbuffer();
+let W=0,H=0,cw=0,ch=0,cell=[4,5];
+function resize(){
+  const dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.round(innerWidth*dpr);cv.height=Math.round(innerHeight*dpr);
+  const s=Math.max(2,Math.round(Math.max(3,Math.min(innerWidth,innerHeight*.6)/150)*dpr));
+  cell=[s,Math.round(s*1.2)];W=Math.ceil(cv.width/cell[0]);H=Math.ceil(cv.height/cell[1]);
+  gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,W,H,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+  for(const k of['MIN_FILTER','MAG_FILTER'])gl.texParameteri(gl.TEXTURE_2D,gl['TEXTURE_'+k],gl.NEAREST);
+  for(const k of['S','T'])gl.texParameteri(gl.TEXTURE_2D,gl['TEXTURE_WRAP_'+k],gl.CLAMP_TO_EDGE);
+  gl.bindRenderbuffer(gl.RENDERBUFFER,rb);gl.renderbufferStorage(gl.RENDERBUFFER,gl.DEPTH_COMPONENT16,W,H);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,fb);
+  gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,tex,0);
+  gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,rb);
+}
+addEventListener('resize',resize);resize();
+
+/* ---------- input ---------- */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let start=performance.now()-(still?20000:0),dyaw=0,dpitch=0,uz=1,touched=-1e9,pinch=0;
+const ptr=new Map();
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);pinch=0};
+cv.onpointermove=e=>{const o=ptr.get(e.pointerId);if(!o)return;touched=performance.now();
+  ptr.set(e.pointerId,[e.clientX,e.clientY]);
+  if(ptr.size===2){const[a,b]=[...ptr.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)uz=Math.max(.6,Math.min(2.6,uz*d/pinch));pinch=d;return}
+  dyaw+=(e.clientX-o[0])*.008;dpitch=Math.max(-.5,Math.min(.8,dpitch+(e.clientY-o[1])*.006))};
+cv.onpointerup=cv.onpointercancel=e=>{ptr.delete(e.pointerId);pinch=0};
+cv.addEventListener('wheel',e=>{e.preventDefault();touched=performance.now();uz=Math.max(.6,Math.min(2.6,uz*Math.exp(-e.deltaY*.0012)))},{passive:false});
+document.getElementById('flower3dAgain').onclick=()=>{start=performance.now();dyaw=dpitch=0;uz=1;touched=-1e9};
+
+/* ---------- loop ---------- */
+function flyPos(i,t){const s=t*(.34+i*.07)+i*2.2,r=2.15+.3*Math.sin(s*1.7);
+  let p=[Math.cos(s)*r,1.35+i*.45+.4*Math.sin(s*2.3),Math.sin(s)*r*.8+.4];
+  if(i===0)p=mix([-4.5,-3,1],p,sm(0,4,t));
+  return p}
+function draw(now){
+  const t=(now-start)/1000,idle=now-touched>2500&&!ptr.size;
+  const m=((t-7)%18+18)%18,auto=t<7||still?1:1+.85*(sm(0,3.5,m)-sm(7,11,m));
+  const zoom=(idle?auto:1)*uz,fit=Math.min(1,(innerWidth/innerHeight)/.82);
+  const asp=[fit*innerHeight/innerWidth,fit];
+  gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.viewport(0,0,W,H);
+  gl.enable(gl.DEPTH_TEST);gl.clearColor(.012,.008,.012,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(P);gl.disableVertexAttribArray(qa);
+  gl.uniform1f(U.t,t);gl.uniform1f(U.yaw,(still?0:Math.sin(t*.28)*.55)+dyaw);
+  gl.uniform1f(U.pitch,.3+dpitch);gl.uniform1f(U.zoom,zoom);gl.uniform2fv(U.asp,asp);
+  /* point size in cells: world size * half-height in cells */
+  gl.uniform1f(U.px,.031*asp[1]*H/2);gl.uniform1f(U.isFly,0);bind(main);gl.drawArrays(gl.POINTS,0,N);
+  gl.uniform1f(U.isFly,1);bind(wing);
+  for(let i=0;i<3;i++){const a=flyPos(i,t),b=flyPos(i,t+.1);
+    gl.uniform3fv(U.at,a);gl.uniform1f(U.head,Math.atan2(a[0]-b[0],a[2]-b[2]));
+    gl.uniform1f(U.flap,.25+.85*Math.sin(t*11+i*2));gl.drawArrays(gl.POINTS,0,fly.length/10)}
+  A.forEach(a=>gl.disableVertexAttribArray(a));
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.disable(gl.DEPTH_TEST);
+  gl.useProgram(Q);gl.bindBuffer(gl.ARRAY_BUFFER,quad);gl.enableVertexAttribArray(qa);gl.vertexAttribPointer(qa,2,gl.FLOAT,false,0,0);
+  gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.uniform2f(gl.getUniformLocation(Q,'cells'),W,H);gl.uniform2fv(gl.getUniformLocation(Q,'cell'),cell);
+  gl.drawArrays(gl.TRIANGLES,0,3);
+  requestAnimationFrame(draw);
+}
+window.__seek=s=>{start=performance.now()-s*1000};
+requestAnimationFrame(draw);
+}
+
+</script></body></html>
